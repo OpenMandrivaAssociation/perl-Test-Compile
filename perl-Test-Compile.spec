@@ -2,13 +2,12 @@
 
 Name:		perl-%{upstream_name}
 Version:	3.3.3
-Release:	1
-
+Release:	2
 Summary:	Check whether Perl module files compile correctly
 
 License:	GPL+ or Artistic
 Group:		Development/Perl
-Url:		https://search.cpan.org/dist/%{upstream_name}
+Url:		https://metacpan.org/dist/Test-Compile
 Source0:	http://www.cpan.org/modules/by-module/Test/%{upstream_name}-v%{version}.tar.gz
 
 BuildRequires:	make
